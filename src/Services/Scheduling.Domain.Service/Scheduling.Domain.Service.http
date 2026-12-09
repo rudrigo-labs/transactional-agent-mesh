@@ -1,0 +1,6 @@
+@Scheduling.Domain.Service_HostAddress = http://localhost:5074
+
+GET {{Scheduling.Domain.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
